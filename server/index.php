@@ -690,11 +690,13 @@ try {
             }
             // server-side random selection
             $roll = random_int(1, 100);
-            if ($roll <= 30) $reward = ['key' => 'coins_10', 'label' => '10 Ocean Coins', 'coins' => 10];
-            elseif ($roll <= 55) $reward = ['key' => 'coins_20', 'label' => '20 Ocean Coins', 'coins' => 20];
-            elseif ($roll <= 70) $reward = ['key' => 'coins_30', 'label' => '30 Ocean Coins', 'coins' => 30];
-            elseif ($roll <= 85) $reward = ['key' => 'card_common', 'label' => 'Carte océan commune', 'coins' => 0, 'rarity' => 'COMMON'];
-            elseif ($roll <= 93) $reward = ['key' => 'card_rare', 'label' => 'Carte océan rare', 'coins' => 0, 'rarity' => 'RARE'];
+            if ($roll <= 28) $reward = ['key' => 'coins_10', 'label' => '10 Ocean Coins', 'coins' => 10];
+            elseif ($roll <= 48) $reward = ['key' => 'coins_20', 'label' => '20 Ocean Coins', 'coins' => 20];
+            elseif ($roll <= 62) $reward = ['key' => 'coins_30', 'label' => '30 Ocean Coins', 'coins' => 30];
+            elseif ($roll <= 72) $reward = ['key' => 'coins_50', 'label' => '50 Ocean Coins', 'coins' => 50];
+            elseif ($roll <= 78) $reward = ['key' => 'coins_100', 'label' => '100 Ocean Coins', 'coins' => 100];
+            elseif ($roll <= 88) $reward = ['key' => 'card_common', 'label' => 'Carte océan commune', 'coins' => 0, 'rarity' => 'COMMON'];
+            elseif ($roll <= 94) $reward = ['key' => 'card_rare', 'label' => 'Carte océan rare', 'coins' => 0, 'rarity' => 'RARE'];
             else $reward = ['key' => 'eco_challenge', 'label' => 'Défi éco spécial', 'coins' => 0, 'challenge' => true];
 
             // decrement spin

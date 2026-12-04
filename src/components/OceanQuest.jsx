@@ -3,14 +3,14 @@ import { useAuth } from '../context/AuthContext'
 import { api } from '../lib/api'
 
 const SEGMENTS = [
-  { key: 'coins_10', label: '10 🪙', color: '#2ee6c5', prob: 30, icon: '🪙' },
-  { key: 'coins_20', label: '20 🪙', color: '#38bdf8', prob: 25, icon: '🪙' },
-  { key: 'coins_30', label: '30 🪙', color: '#fbbf24', prob: 15, icon: '🪙' },
-  { key: 'coins_50', label: '50 🪙', color: '#f6e05e', prob: 12, icon: '🪙' },
-  { key: 'coins_100', label: '100 🪙', color: '#f59e0b', prob: 8, icon: '💰' },
-  { key: 'card_common', label: 'Carte commune', color: '#a78bfa', prob: 15, icon: '🃏' },
-  { key: 'card_rare', label: 'Carte rare', color: '#f472b6', prob: 8, icon: '✨' },
-  { key: 'eco_challenge', label: 'Défi éco', color: '#34d399', prob: 7, icon: '♻️' },
+  { key: 'coins_10', label: '10 🪙', color: '#2ee6c5', prob: 28, icon: '🪙' },
+  { key: 'coins_20', label: '20 🪙', color: '#38bdf8', prob: 20, icon: '🪙' },
+  { key: 'coins_30', label: '30 🪙', color: '#fbbf24', prob: 14, icon: '🪙' },
+  { key: 'coins_50', label: '50 🪙', color: '#f6e05e', prob: 10, icon: '🪙' },
+  { key: 'coins_100', label: '100 🪙', color: '#f59e0b', prob: 6, icon: '💰' },
+  { key: 'card_common', label: 'Carte commune', color: '#a78bfa', prob: 10, icon: '🃏' },
+  { key: 'card_rare', label: 'Carte rare', color: '#f472b6', prob: 6, icon: '✨' },
+  { key: 'eco_challenge', label: 'Défi éco', color: '#34d399', prob: 6, icon: '♻️' },
 ]
 
 // Cumulative layout: each segment's arc is proportional to its probability.

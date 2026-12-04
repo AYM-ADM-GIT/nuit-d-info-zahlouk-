@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { useAuth } from '../context/AuthContext'
 
 const CHAT_KEY = 'zahlouk:chat_messages'
 
